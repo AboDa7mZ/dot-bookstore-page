@@ -18,9 +18,9 @@ This audit is of our current lab page, on Mobile.
 
 | Category | Score | Top finding (element or file) | Fix |
 |---|---|---|---|
-| Performance | 100 | [check Insights/Diagnostics] | [fix] |
+| Performance | 100 | Render-blocking request: `style.css` | Keep the CSS small; inline critical styles if it grows |
 | Accessibility | 100 | No failed checks shown by the score | Keep contrast and semantic HTML as content grows |
-| Best Practices | 96 | [failed audit from report] | [fix] |
+| Best Practices | 96 | Console error: `favicon.ico` returns 404 | Add a favicon and link it in `<head>` of `index.html` |
 | SEO | 90 | No meta description (`<head>` in `index.html`) | Add `<meta name="description">` with a short store summary |
 
 ## 3. Goals
