@@ -27,7 +27,7 @@ This audit is of our current lab page, on Mobile.
 
 1. Lighthouse Mobile Performance of at least 90, with LCP of 2.5 s or less.
 2. Accessibility and SEO of at least 95, with alt text on every book cover.
-3. A customer can search the catalogue and send a “Notify me” request, with 100% of valid test requests saved in the database.
+3. A customer can search the catalogue and send a “Notify me” request, with all of 20 valid test requests saved in the database.
 
 ## 4. Proposed site
 
